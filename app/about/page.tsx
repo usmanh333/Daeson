@@ -2,6 +2,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, Linkedin, Mail, ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -34,6 +35,7 @@ const personSchemas = [
     "@id": "https://daesontechnologies.online/about#mahnoor-zafar",
     name: "Mahnoor Zafar",
     jobTitle: "Founder & Strategic Systems Lead",
+    image: "https://daesontechnologies.online/team/mahnoor-zafar.jpg",
     description:
       "Mahnoor Zafar is the Founder and Strategic Systems Lead of Daeson Technologies. She leads operational architecture, workflow intelligence design, and strategic client relationships across real estate and governance-sensitive industry engagements.",
     worksFor: {
@@ -60,6 +62,7 @@ const personSchemas = [
     "@id": "https://daesontechnologies.online/about#usman-ahmad",
     name: "Usman Ahmad",
     jobTitle: "Co-Founder & Technical Lead",
+    image: "https://daesontechnologies.online/team/usman-ahmad.jpg",
     description:
       "Usman Ahmad is Co-Founder and Technical Lead of Daeson Technologies. He leads system architecture, engineering execution, and AI infrastructure across Daeson's enterprise operational platforms.",
     worksFor: {
@@ -91,6 +94,7 @@ const webPageSchema = {
 const leaders = [
   {
     initials: "MZ",
+    photo: "/team/mahnoor-zafar.jpg",
     name: "Mahnoor Zafar",
     title: "Founder & Strategic Systems Lead",
     accentColor: "var(--blue)",
@@ -112,13 +116,14 @@ const leaders = [
   },
   {
     initials: "UA",
+    photo: "/team/usman-ahmad.jpg",
     name: "Usman Ahmad",
     title: "Co-Founder & Technical Lead",
     accentColor: "var(--text-secondary)",
     tintHex: "#8B5CF6",
     linkedin: null as null | string,
     bio: [
-      "Usman leads the technical execution of Daeson's operational infrastructure platforms. His responsibility spans system architecture, engineering leadership, and the technical operations that ensure every platform we build is enterprise-grade, scalable, and fully owned by the client.",
+      "Usman leads the technical execution of Daeson's operational infrastructure platforms. His responsibility spans system architecture, engineering leadership, and the technical operations that ensure every platform we build is enterprise-grade, secure and scalable.",
       "He translates Daeson's operational architecture decisions into production systems, overseeing the engineering of AI-integrated platforms for real estate, Islamic finance, and enterprise operations. His approach prioritizes clean architecture, long-term maintainability, and systems that perform at the scale clients actually need.",
       "Prior to Daeson, Usman worked across the full stack of enterprise software development with particular depth in AI integration, data infrastructure, and system design for regulated industries.",
     ],
@@ -230,10 +235,10 @@ export default function AboutPage() {
                   Ownership model
                 </p>
                 <p className="text-[13px] font-semibold mb-1" style={{ color: "var(--text-primary)" }}>
-                  No vendor lock-in
+                  Clear ownership terms
                 </p>
                 <p className="text-[12px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>
-                  Every system we build is fully owned by the client, source code, data, and architecture.
+                  Code, data and IP ownership terms are agreed clearly in writing before work starts.
                 </p>
               </div>
               <div>
@@ -269,18 +274,16 @@ export default function AboutPage() {
                 <div className="p-8 flex flex-col gap-6" style={{ borderColor: "var(--border)" }}>
                   {/* Portrait */}
                   <div
-                    className="w-16 h-16 rounded-2xl border flex items-center justify-center"
-                    style={{
-                      background: `linear-gradient(135deg, ${leader.tintHex}18 0%, ${leader.tintHex}08 100%)`,
-                      borderColor: `${leader.tintHex}28`,
-                    }}
+                    className="relative w-full max-w-[216px] aspect-[4/5] rounded-2xl overflow-hidden"
+                    style={{ border: "1px solid var(--border-strong)", backgroundColor: "#F6F0E4" }}
                   >
-                    <span
-                      className="text-[18px] font-black tracking-tight"
-                      style={{ color: leader.accentColor }}
-                    >
-                      {leader.initials}
-                    </span>
+                    <Image
+                      src={leader.photo}
+                      alt={`${leader.name}, ${leader.title} at Daeson Technologies`}
+                      fill
+                      sizes="216px"
+                      className="object-cover object-top"
+                    />
                   </div>
 
                   <div>
@@ -452,8 +455,8 @@ export default function AboutPage() {
                 accent: "var(--blue)",
               },
               {
-                title: "Ownership over dependency",
-                body: "Every system we build is fully owned by the client. No vendor lock-in, no perpetual licensing, no black-box infrastructure. Businesses that operate at scale deserve to own the systems that power them.",
+                title: "Transparency over dependency",
+                body: "Ownership, data and licensing terms are agreed clearly upfront. No black-box infrastructure, no surprises. Businesses that operate at scale deserve to understand and control the systems that power them.",
                 accent: "var(--gold)",
               },
               {

@@ -198,7 +198,7 @@ export default function ArticlePage() {
 
             <h2 className={H2} style={{ color: "var(--text-primary)" }}>Where Aylinor fits</h2>
             <p className={P}>
-              <Link href="/amanah-ai" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Aylinor</Link>{" "}
+              <Link href="/aylinor" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Aylinor</Link>{" "}
               is Daeson Technologies&apos; AI-powered Shariah compliance and governance platform for Islamic financial
               institutions. It helps Shariah teams work in a more organised, consistent and auditable way, while
               scholars keep the final decision. It is in private preview, with access available to institutions on

@@ -237,7 +237,7 @@ export default function ArticlePage() {
 
             <h2 className="text-[24px] font-bold tracking-tight pt-4" style={{ color: "var(--text-primary)" }}>Aylinor: an upcoming example of compliance intelligence</h2>
             <p className="text-[15px] leading-[1.85]">
-              <Link href="/amanah-ai" style={{ color: "var(--gold)", fontWeight: 600 }}>Aylinor</Link>,
+              <Link href="/aylinor" style={{ color: "var(--gold)", fontWeight: 600 }}>Aylinor</Link>,
               developed by Daeson Technologies, is an upcoming platform focused on Shariah
               compliance intelligence for Islamic financial institutions. It is designed to support Shariah compliance and governance, helping Shariah teams work in a more organised, consistent and auditable way, while scholars keep the final decision.
             </p>
@@ -309,7 +309,7 @@ export default function ArticlePage() {
                 <Link href="/contact" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-bold rounded-xl hover:opacity-90 transition-all" style={{ backgroundColor: "var(--purple-fill)", color: "#FFFFFF" }}>
                   Talk to Us <ArrowRight size={14} />
                 </Link>
-                <Link href="/amanah-ai" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all" style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}>
+                <Link href="/aylinor" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all" style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}>
                   Explore Aylinor
                 </Link>
               </div>

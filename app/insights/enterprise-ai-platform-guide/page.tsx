@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
+    "enterprise AI deployment best practices",
     "enterprise AI platform development",
     "enterprise AI platform",
     "AI transformation roadmap",
@@ -46,6 +47,7 @@ const faqs = [
   { q: "What security considerations matter most for enterprise AI?", a: "Access control and data handling matter most: who can see what data, how AI outputs are logged, how sensitive information is protected in transit and storage, and whether the system meets the regulatory requirements of your industry and jurisdiction." },
   { q: "Who should be involved in planning an enterprise AI platform?", a: "At minimum, representatives from the business function the platform will serve, IT or data teams who understand current systems, and someone accountable for governance and compliance. Planning without business-side involvement is a common cause of low adoption after launch." },
   { q: "Should a business build an enterprise AI platform from scratch or extend existing systems?", a: "Extending existing systems through integration is often more practical than building from scratch, provided your current systems expose the necessary data and APIs. A full custom build is usually reserved for cases where no combination of existing tools fits the requirement." },
+  { q: "What are the best practices for deploying an enterprise AI platform?", a: "Start with one measurable use case, assess data readiness before building, design security and role-based access from day one, confirm integrations early, define which decisions need human approval, pilot with real users and data, then expand in phases while monitoring data quality and results." },
 ];
 
 const articleSchema = {

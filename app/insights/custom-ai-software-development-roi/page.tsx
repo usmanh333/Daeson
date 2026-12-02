@@ -258,7 +258,7 @@ export default function ArticlePage() {
               jurisprudential question. A narrower, more defensible scope is a system that reduces the administrative
               work around a review and keeps a clear record, while leaving the actual determination with qualified
               scholars. This is the discipline behind{" "}
-              <Link href="/amanah-ai" className="underline underline-offset-2" style={{ color: "var(--blue)" }}>
+              <Link href="/aylinor" className="underline underline-offset-2" style={{ color: "var(--blue)" }}>
                 Aylinor
               </Link>
               , Daeson Technologies&apos; Shariah compliance and governance platform: a defined, auditable scope

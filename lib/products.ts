@@ -1,6 +1,6 @@
-// Live product sites, every "Aylinor", "Home 1.0" and "LuxeProperty AI" button points here.
+// Product destinations: Aylinor lives on this site (/aylinor); Home 1.0 and LuxeProperty AI are separate product sites.
 export const PRODUCT_URLS = {
-  aylinor: "https://aylinor.daesontechnologies.online/",
+  aylinor: "/aylinor",
   home: "https://home1-0.daesontechnologies.online/",
   luxe: "https://luxepropertyai.daesontechnologies.online/",
 } as const;

@@ -5,6 +5,8 @@ import Image from "next/image";
 import { PRODUCT_URLS, linkTargetProps } from "@/lib/products";
 
 const solutions = [
+  { label: "Consultancy", href: "/consultancy" },
+  { label: "Workshops", href: "/workshops" },
   { label: "Real Estate Infrastructure", href: "/real-estate" },
   { label: "Aylinor", href: PRODUCT_URLS.aylinor },
   { label: "Enterprise AI Systems", href: "/industries" },

@@ -96,7 +96,7 @@ export default function ArticlePage() {
               <Link href="/insights/islamic-banking-software-guide" style={{ color: "var(--gold)", fontWeight: 600 }}>our Islamic banking software guide</Link>.
             </p>
             <p className="text-[15px] leading-[1.85]">
-              <Link href="/amanah-ai" style={{ color: "var(--gold)", fontWeight: 600 }}>Aylinor</Link>, the
+              <Link href="/aylinor" style={{ color: "var(--gold)", fontWeight: 600 }}>Aylinor</Link>, the
               Shariah compliance intelligence platform being developed by Daeson Technologies, starts
               with Murabaha workflow intelligence for exactly this reason: it is the highest-volume,
               highest-review-burden product for most institutions.
@@ -114,7 +114,7 @@ export default function ArticlePage() {
               <h2 className="text-[24px] font-bold mb-3 tracking-tight" style={{ color: "var(--text-primary)" }}>Need software built around the actual Murabaha workflow?</h2>
               <div className="flex flex-wrap gap-4 justify-center mt-2">
                 <Link href="/contact" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-bold rounded-xl hover:opacity-90 transition-all" style={{ backgroundColor: "var(--purple-fill)", color: "#FFFFFF" }}>Talk to Us <ArrowRight size={14} /></Link>
-                <Link href="/amanah-ai" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all" style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}>Explore Aylinor</Link>
+                <Link href="/aylinor" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all" style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}>Explore Aylinor</Link>
               </div>
             </div>
           </div>

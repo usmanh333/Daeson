@@ -54,7 +54,7 @@ const industries = [
       "Fragmented multi-market regulatory reporting",
     ],
     what: "Aylinor is an AI-powered Shariah compliance and governance platform that helps Shariah teams work in a more organised, consistent and auditable way, with scholars keeping the final decision.",
-    href: "/amanah-ai",
+    href: "/aylinor",
     cta: "Explore Aylinor",
   },
   {

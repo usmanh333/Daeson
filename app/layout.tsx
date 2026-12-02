@@ -151,6 +151,7 @@ const organizationSchema = {
       "@type": "Person",
       "@id": "https://daesontechnologies.online/about#mahnoor-zafar",
       name: "Mahnoor Zafar",
+      image: "https://daesontechnologies.online/team/mahnoor-zafar.jpg",
       jobTitle: "Founder & Strategic Systems Lead",
       url: "https://daesontechnologies.online/about",
       sameAs: ["https://www.linkedin.com/in/mahnoor-zafar-6a33a4248/"],
@@ -166,6 +167,7 @@ const organizationSchema = {
       "@type": "Person",
       "@id": "https://daesontechnologies.online/about#usman-ahmad",
       name: "Usman Ahmad",
+      image: "https://daesontechnologies.online/team/usman-ahmad.jpg",
       jobTitle: "Co-Founder & Technical Lead",
       url: "https://daesontechnologies.online/about",
       knowsAbout: [
@@ -237,7 +239,7 @@ const organizationSchema = {
         name: "Aylinor: Islamic Finance Intelligence",
         description:
           "AI-powered Shariah compliance and governance platform for Islamic financial institutions, with scholars keeping the final decision. Access on request.",
-        url: "https://daesontechnologies.online/amanah-ai",
+        url: "https://daesontechnologies.online/aylinor",
       },
       {
         "@type": "Offer",
@@ -291,6 +293,7 @@ const founderSchemas = [
     "@type": "Person",
     "@id": "https://daesontechnologies.online/about#mahnoor-zafar",
     name: "Mahnoor Zafar",
+    image: "https://daesontechnologies.online/team/mahnoor-zafar.jpg",
     jobTitle: "Founder & Strategic Systems Lead",
     description:
       "Mahnoor Zafar is the Founder of Daeson Technologies, an enterprise technology company specializing in AI-powered operational infrastructure for real estate, Islamic finance, and enterprise organizations.",
@@ -310,6 +313,7 @@ const founderSchemas = [
     "@type": "Person",
     "@id": "https://daesontechnologies.online/about#usman-ahmad",
     name: "Usman Ahmad",
+    image: "https://daesontechnologies.online/team/usman-ahmad.jpg",
     jobTitle: "Co-Founder & Technical Lead",
     worksFor: { "@type": "Organization", name: "Daeson Technologies", url: "https://daesontechnologies.online" },
     url: "https://daesontechnologies.online/about",

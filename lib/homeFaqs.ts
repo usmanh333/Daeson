@@ -74,4 +74,8 @@ Islamic finance, where Shariah compliance workflows require purpose-built suppor
 
 Our products, Aylinor, Home 1.0, and LuxeProperty AI, are each built for one of these contexts.`,
   },
+  {
+    q: "Does Daeson Technologies offer consultancy and workshops?",
+    a: `Yes. Daeson Technologies provides Islamic fintech consultancy and IT and AI consultancy for clients worldwide, working alongside your Shariah advisers rather than replacing them. We also run live workshops, including "ChatGPT and Claude Are Not Your Shariah Officer", AI in Islamic banking, AI automation for business, real estate workflow automation and enterprise AI deployment.`,
+  },
 ];

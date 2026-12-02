@@ -278,7 +278,7 @@ export default function ArticlePage() {
             <p className={P}>
               Islamic finance needs clear documentation, because every transaction must be traceable to its structure,
               conditions, approvals and Shariah basis.{" "}
-              <Link href="/amanah-ai" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Aylinor</Link>{" "}
+              <Link href="/aylinor" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Aylinor</Link>{" "}
               helps Shariah teams keep that trail organised and auditable, while scholars keep the final decision.
             </p>
 

@@ -1,11 +1,12 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { GOLD_LIGHT } from "@/lib/services";
 
 export default function CTA() {
+  const reduce = useReducedMotion();
   return (
     <section className="px-6 py-20 md:py-24" style={{ backgroundColor: "var(--bg-page)" }}>
       <motion.div
@@ -16,8 +17,35 @@ export default function CTA() {
         className="relative overflow-hidden max-w-6xl mx-auto rounded-[32px] px-8 py-20 md:py-24 text-center"
         style={{ backgroundColor: "#1F3D2B" }}
       >
-        <span aria-hidden className="absolute -left-28 -bottom-28 w-80 h-80 rounded-full pointer-events-none" style={{ border: "1px solid rgba(139,92,246,0.35)" }} />
-        <span aria-hidden className="absolute -right-20 -top-20 w-60 h-60 rounded-full pointer-events-none" style={{ border: "1px solid rgba(243,236,221,0.10)" }} />
+        <motion.span
+          aria-hidden
+          className="absolute -left-28 -bottom-28 w-80 h-80 rounded-full pointer-events-none"
+          style={{ border: "1.5px dashed rgba(139,92,246,0.45)" }}
+          animate={reduce ? undefined : { rotate: 360 }}
+          transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
+        />
+        <motion.span
+          aria-hidden
+          className="absolute -right-20 -top-20 w-60 h-60 rounded-full pointer-events-none"
+          style={{ border: "1px dashed rgba(243,236,221,0.18)" }}
+          animate={reduce ? undefined : { rotate: -360 }}
+          transition={{ duration: 45, repeat: Infinity, ease: "linear" }}
+        />
+        {[
+          { l: "12%", t: "22%", s: 6, d: 0 },
+          { l: "86%", t: "64%", s: 8, d: 1.2 },
+          { l: "72%", t: "18%", s: 4, d: 0.6 },
+          { l: "20%", t: "74%", s: 5, d: 1.8 },
+        ].map((p, i) => (
+          <motion.span
+            key={i}
+            aria-hidden
+            className="absolute rounded-full pointer-events-none"
+            style={{ left: p.l, top: p.t, width: p.s, height: p.s, backgroundColor: i % 2 ? "#C4B5FD" : "#E8DCC4" }}
+            animate={reduce ? undefined : { y: [0, -14, 0], opacity: [0.4, 1, 0.4] }}
+            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: p.d }}
+          />
+        ))}
 
         <div className="relative max-w-3xl mx-auto">
           <p className="inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.22em] mb-8" style={{ color: GOLD_LIGHT }}>

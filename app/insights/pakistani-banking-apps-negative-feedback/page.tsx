@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
+    "banking apps not working Pakistan",
     "Pakistani banking apps",
     "banking app reviews Pakistan",
     "mobile banking problems Pakistan",
@@ -51,6 +52,7 @@ const faqs = [
   { q: "What is SBP Sunwai?", a: "Sunwai is the State Bank of Pakistan's customer complaint portal and app, which lets customers lodge complaints against banks, microfinance banks and development finance institutions." },
   { q: "What does a good banking app look like?", a: "It loads quickly and works reliably, makes common actions such as transfers, bill payments and card management easy, explains errors clearly, shows transaction status, offers accessible support, protects customers without unnecessary friction, and improves continuously based on real user feedback." },
   { q: "Should banks stop building apps in-house?", a: "Not necessarily. Banks need the right leadership, processes and accountability, whether they build in-house, with a partner or both. Technology should be treated as a core business capability." },
+  { q: "Why are banking apps not working in Pakistan?", a: "When a banking app is not working, common causes include a temporary outage or scheduled maintenance at the bank, OTP or SMS delivery delays, an outdated app version, weak mobile data or Wi-Fi, and security checks blocking a new device. Updating the app, checking your connection and the bank's official channels usually helps. If the problem continues, contact the bank, and if it is not resolved, customers can escalate through the State Bank of Pakistan's Sunwai complaint portal." },
 ];
 
 const articleSchema = {
@@ -269,7 +271,7 @@ export default function ArticlePage() {
             <p className={P}>
               Daeson Technologies believes financial institutions need technology built with the same discipline as
               modern digital products: clear workflows, strong testing, user-centred design and continuous improvement.{" "}
-              <Link href="/amanah-ai" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Aylinor</Link>{" "}
+              <Link href="/aylinor" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Aylinor</Link>{" "}
               applies this approach to Shariah review and compliance.
             </p>
 

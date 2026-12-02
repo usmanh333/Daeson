@@ -125,7 +125,7 @@ export default function ArticlePage() {
               have done. Well-designed systems are built to surface ambiguity, not paper over it.
             </p>
             <p className="text-[15px] leading-[1.85]">
-              This is the design principle behind how <Link href="/amanah-ai" style={{ color: "var(--gold)", fontWeight: 600 }}>Aylinor</Link> approaches
+              This is the design principle behind how <Link href="/aylinor" style={{ color: "var(--gold)", fontWeight: 600 }}>Aylinor</Link> approaches
               AAOIFI and IFSB awareness, structured to support a scholar&apos;s judgment with organized,
               standards-aware information, not to generate a ruling on its own.
             </p>
@@ -161,7 +161,7 @@ export default function ArticlePage() {
                 <Link href="/contact" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-bold rounded-xl hover:opacity-90 transition-all" style={{ backgroundColor: "var(--purple-fill)", color: "#FFFFFF" }}>
                   Talk to Us <ArrowRight size={14} />
                 </Link>
-                <Link href="/amanah-ai" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all" style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}>
+                <Link href="/aylinor" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all" style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}>
                   Explore Aylinor
                 </Link>
               </div>

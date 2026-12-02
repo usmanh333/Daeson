@@ -1,9 +1,12 @@
 "use client";
 
-import { useState, FormEvent } from "react";
+import { useState, useEffect, FormEvent } from "react";
 import { ArrowRight, CheckCircle } from "lucide-react";
 
 const interests = [
+  "Islamic Fintech Consultancy",
+  "IT Consultancy",
+  "Workshop",
   "Real Estate Operations Platform",
   "Aylinor",
   "Enterprise AI Systems",
@@ -33,6 +36,19 @@ const teamSizes = ["1 to 10", "11 to 50", "51 to 200", "200+"];
 
 export default function ContactForm() {
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const [interest, setInterest] = useState("");
+  const [challenge, setChallenge] = useState("");
+
+  // Links such as /contact?interest=Workshop&topic=... pre-fill the form.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const wanted = params.get("interest");
+    if (wanted && interests.includes(wanted)) setInterest(wanted);
+    const topic = params.get("topic");
+    if (topic) setChallenge(`I'm interested in: ${topic.slice(0, 160)}
+
+`);
+  }, []);
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -165,6 +181,8 @@ export default function ContactForm() {
           <select
             name="area_of_interest"
             required
+            value={interest}
+            onChange={(e) => setInterest(e.target.value)}
             className="w-full rounded-xl px-4 py-3 text-[13px] focus:outline-none appearance-none"
             style={{ backgroundColor: "var(--bg-page)", border: "1px solid var(--border)", color: "var(--text-primary)" }}
           >
@@ -248,6 +266,8 @@ export default function ContactForm() {
           <textarea
             name="challenge"
             required
+            value={challenge}
+            onChange={(e) => setChallenge(e.target.value)}
             rows={4}
             className="w-full rounded-xl px-4 py-3 text-[13px] transition-colors focus:outline-none resize-none"
             style={{ backgroundColor: "var(--bg-page)", border: "1px solid var(--border)", color: "var(--text-primary)" }}

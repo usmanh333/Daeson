@@ -88,7 +88,7 @@ const pillars = [
       "Human oversight on automated decisions",
       "Security review before go-live",
     ],
-    href: "/amanah-ai",
+    href: "/aylinor",
     accent: GOLD,
   },
 ];
@@ -105,7 +105,7 @@ const products = [
     name: "Aylinor",
     audience: "Islamic banks · Islamic windows · Shariah advisory firms",
     body: "AI-powered Shariah compliance and governance platform. It helps Shariah teams work in a more organised, consistent and auditable way, while scholars keep the final decision. Currently in private preview.",
-    href: "/amanah-ai",
+    href: "/aylinor",
     dark: true,
   },
   {

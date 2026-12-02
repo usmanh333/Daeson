@@ -4,6 +4,8 @@ import Hero from "@/components/Hero";
 import TrustMarquee from "@/components/TrustMarquee";
 import AylinorAnnouncement from "@/components/AylinorAnnouncement";
 import WhatWeBuild from "@/components/WhatWeBuild";
+import ConsultancyWorkshops from "@/components/ConsultancyWorkshops";
+import SystemsOrbit from "@/components/home/SystemsOrbit";
 import WhyDaeson from "@/components/WhyDaeson";
 import LeadershipSection from "@/components/LeadershipSection";
 import Testimonials from "@/components/Testimonials";
@@ -111,7 +113,9 @@ export default function Home() {
         <TrustMarquee />
         <AylinorAnnouncement />
         <Testimonials />
+        <SystemsOrbit />
         <WhatWeBuild />
+        <ConsultancyWorkshops />
         <WhyDaeson />
         <LeadershipSection />
         <InsightsPreview />

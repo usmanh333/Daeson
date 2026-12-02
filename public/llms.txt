@@ -22,9 +22,11 @@ UAE, Saudi Arabia, GCC, Canada, United States, United Kingdom, Pakistan
 
 - [Homepage](https://daesontechnologies.online): Company overview
 - [Real Estate Infrastructure](https://daesontechnologies.online/real-estate): Owned operational platforms for real estate firms
-- [Aylinor (Islamic Finance)](https://daesontechnologies.online/amanah-ai): Shariah compliance intelligence platform, formerly Amanah AI
+- [Aylinor (Islamic Finance)](https://daesontechnologies.online/aylinor): Shariah compliance intelligence platform, formerly Amanah AI
 - [Industries Overview](https://daesontechnologies.online/industries): Sectors served
 - [Our Expertise](https://daesontechnologies.online/expertise): AI, Agentic AI, custom software, and enterprise security
+- [Consultancy](https://daesontechnologies.online/consultancy): Islamic fintech consultancy and IT/AI consultancy, worldwide. Daeson works alongside clients' Shariah advisers; it does not issue Shariah rulings.
+- [Workshops](https://daesontechnologies.online/workshops): Live workshops on AI in Islamic banking, why general AI chatbots are not a Shariah officer, AI automation, real estate workflow automation and enterprise AI deployment
 - [Research & Whitepapers](https://daesontechnologies.online/research): Whitepapers and research reports
 - [Insights & Analysis](https://daesontechnologies.online/insights): Analysis and commentary
 - [Press & Media Coverage](https://daesontechnologies.online/pr): Press mentions and announcements

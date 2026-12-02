@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { SERVICES, GOLD, GOLD_LIGHT } from "@/lib/services";
+import TiltCard from "@/components/home/TiltCard";
 
 export default function WhatWeBuild() {
   return (
@@ -42,6 +43,7 @@ export default function WhatWeBuild() {
               viewport={{ once: true }}
               transition={{ delay: i * 0.05, duration: 0.45, ease: "easeOut" }}
             >
+              <TiltCard className="h-full">
               <Link
                 href={s.href}
                 className="lift-card group h-full rounded-2xl p-7 flex flex-col min-h-[210px]"
@@ -61,6 +63,7 @@ export default function WhatWeBuild() {
                 <h3 className="text-[16.5px] font-bold tracking-tight mb-2" style={{ color: "var(--text-primary)" }}>{s.title}</h3>
                 <p className="text-[13.5px] leading-relaxed" style={{ color: "var(--text-secondary)" }}>{s.body}</p>
               </Link>
+              </TiltCard>
             </motion.div>
           ))}
 

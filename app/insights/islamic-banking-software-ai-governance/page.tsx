@@ -188,7 +188,7 @@ export default function ArticlePage() {
             </h2>
             <p className="text-[15px] leading-[1.85]">
               This is the thinking behind{" "}
-              <Link href="/amanah-ai" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>
+              <Link href="/aylinor" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>
                 Aylinor
               </Link>
               , Daeson Technologies&apos; Shariah compliance and governance platform for Islamic financial

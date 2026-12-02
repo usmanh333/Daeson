@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   description:
     "How Shariah-compliant banking software supports modern Islamic financial institutions, governance, contract-level review, and where AI can responsibly help.",
   keywords: [
+    "sharia compliant banking software",
     "Shariah-compliant banking software",
     "Shariah compliance intelligence",
     "Islamic finance governance software",
@@ -38,6 +39,7 @@ const faqs = [
     q: "What should institutions ask vendors before adopting Shariah-compliant software?",
     a: "Institutions should ask which Islamic finance products are supported today, which features are configurable versus custom-built, whether scholars can review and amend findings, whether source references and a complete audit history are preserved, and how AI suggestions are distinguished from approved decisions.",
   },
+  { q: "What is Sharia compliant banking software?", a: "Sharia compliant banking software (also spelled Shariah-compliant) supports Islamic financial institutions in running products and operations according to their approved Islamic finance structures, with governance, documentation and audit records that support the Shariah board. It supports scholars' decisions rather than replacing them." },
 ];
 
 const articleSchema = {
@@ -236,7 +238,7 @@ export default function ArticlePage() {
 
             <h2 className="text-[24px] font-bold tracking-tight pt-4" style={{ color: "var(--text-primary)" }}>Aylinor and the next stage of Shariah compliance intelligence</h2>
             <p className="text-[15px] leading-[1.85]">
-              <Link href="/amanah-ai" style={{ color: "var(--gold)", fontWeight: 600 }}>Aylinor</Link> is
+              <Link href="/aylinor" style={{ color: "var(--gold)", fontWeight: 600 }}>Aylinor</Link> is
               an upcoming platform from Daeson Technologies focused on Shariah compliance
               intelligence for Islamic financial institutions. It is designed to support Shariah compliance and governance, helping Shariah teams work in a more organised, consistent and auditable way, while scholars keep the final decision.
             </p>
@@ -290,7 +292,7 @@ export default function ArticlePage() {
                 <Link href="/contact" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-bold rounded-xl hover:opacity-90 transition-all" style={{ backgroundColor: "var(--purple-fill)", color: "#FFFFFF" }}>
                   Talk to Us <ArrowRight size={14} />
                 </Link>
-                <Link href="/amanah-ai" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all" style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}>
+                <Link href="/aylinor" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all" style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}>
                   Explore Aylinor
                 </Link>
               </div>

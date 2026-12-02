@@ -39,7 +39,7 @@ const amanahSchema = {
     name: "Daeson Technologies",
     url: "https://daesontechnologies.online",
   },
-  url: "https://daesontechnologies.online/amanah-ai",
+  url: "https://daesontechnologies.online/aylinor",
   featureList: [
     "Shariah compliance support",
     "Governance documentation",
@@ -72,7 +72,7 @@ const products = [
       "Scholars keep the final decision",
     ],
     collaboration: "Developed in strategic collaboration with Alhamd Shariah Advisory",
-    href: "/amanah-ai",
+    href: "/aylinor",
     cta: "Explore Aylinor",
   },
   {

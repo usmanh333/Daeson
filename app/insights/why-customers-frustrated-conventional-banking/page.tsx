@@ -218,7 +218,7 @@ export default function ArticlePage() {
             <p className={P}>
               For Islamic banks and financial institutions, customer trust also depends on Shariah confidence.
               Customers want to know that their financing is properly reviewed, documented and governed.{" "}
-              <Link href="/amanah-ai" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Aylinor</Link>{" "}
+              <Link href="/aylinor" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Aylinor</Link>{" "}
               supports Shariah review teams by making the review process more structured and traceable, with
               audit-ready records. This helps institutions build trust through transparency and accountability.
             </p>

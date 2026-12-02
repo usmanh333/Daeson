@@ -272,7 +272,7 @@ export default function ArticlePage() {
                   Request a demonstration <ArrowRight size={14} />
                 </Link>
                 <Link
-                  href="/amanah-ai"
+                  href="/aylinor"
                   className="inline-flex items-center gap-1.5 text-[13px] font-semibold px-2 py-3"
                   style={{ color: "var(--gold)" }}
                 >

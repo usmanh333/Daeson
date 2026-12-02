@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Sparkles, ArrowRight } from "lucide-react";
-import { PRODUCT_URLS, newTab } from "@/lib/products";
+import { PRODUCT_URLS } from "@/lib/products";
 
 export default function AylinorAnnouncement() {
   return (
@@ -42,7 +42,7 @@ export default function AylinorAnnouncement() {
           </p>
 
           <div className="flex flex-wrap items-center gap-4">
-            <Link href={PRODUCT_URLS.aylinor} {...newTab} className="btn-solid inline-flex items-center gap-2 px-6 py-3.5 text-[13px] font-bold rounded-xl">
+            <Link href={PRODUCT_URLS.aylinor} className="btn-solid inline-flex items-center gap-2 px-6 py-3.5 text-[13px] font-bold rounded-xl">
               Learn more about Aylinor <ArrowRight size={14} />
             </Link>
             <span className="text-[12px]" style={{ color: "var(--text-faint)" }}>

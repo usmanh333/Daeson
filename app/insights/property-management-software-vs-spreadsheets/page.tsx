@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
+    "lease management software vs spreadsheet",
     "property management software",
     "property management software vs spreadsheets",
     "property management system",
@@ -78,6 +79,7 @@ const faqs = [
     q: "Does property management software automatically collect rent?",
     a: "Not necessarily. Some systems provide payment links or integrations, while others only track payment records. Confirm the available payment features and regional support before selecting a platform.",
   },
+  { q: "Is specialized software better than a spreadsheet for lease management?", a: "For more than a few leases, usually yes. Specialized lease management software links each lease to its property, tenant, documents and key dates, sends renewal and expiry reminders, and keeps a history that several people can use. A spreadsheet can work for a handful of leases with one person maintaining it, but missed renewal dates and outdated copies become likely as the portfolio grows." },
 ];
 
 const articleSchema = {

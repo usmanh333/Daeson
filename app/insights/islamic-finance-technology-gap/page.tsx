@@ -302,7 +302,7 @@ export default function IslamicFinanceTechGapArticle() {
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link
-                  href="/amanah-ai"
+                  href="/aylinor"
                   className="inline-flex items-center gap-2 px-5 py-2.5 text-[13px] font-semibold rounded-xl transition-colors"
                   style={{ backgroundColor: "var(--purple-fill)", color: "#FFFFFF" }}
                 >

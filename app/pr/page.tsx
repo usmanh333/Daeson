@@ -435,7 +435,7 @@ const perspectives = [
     id: "p4",
     title: "Choosing a Software Provider for Islamic Finance Analytics & Reporting",
     body: "Islamic finance institutions evaluating analytics and reporting software run into a hard requirement most generic fintech tools skip: Shariah governance has to be built into the workflow, not bolted on afterward. That means Shariah review, governance and reporting need to share one auditable record, not live in disconnected tools.",
-    href: "/amanah-ai",
+    href: "/aylinor",
     linkLabel: "How Aylinor approaches this",
   },
 ];

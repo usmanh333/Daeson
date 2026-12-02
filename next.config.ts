@@ -11,6 +11,11 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: "/amanah-ai",
+        destination: "/aylinor",
+        permanent: true,
+      },
+      {
         source: "/press",
         destination: "/pr",
         permanent: true,

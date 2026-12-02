@@ -349,7 +349,7 @@ export default function ArticlePage() {
               </p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <Link
-                  href="/amanah-ai"
+                  href="/aylinor"
                   className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-bold rounded-xl hover:opacity-90 transition-all"
                   style={{ backgroundColor: "var(--purple-fill)", color: "#FFFFFF" }}
                 >

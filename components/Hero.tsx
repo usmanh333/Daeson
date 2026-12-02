@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { PRODUCT_URLS, newTab } from "@/lib/products";
+import { PRODUCT_URLS, linkTargetProps } from "@/lib/products";
 import { GOLD, GOLD_LIGHT } from "@/lib/services";
+import HeroShowcase3D from "@/components/home/HeroShowcase3D";
 
 const focus = ["AI & Agentic AI", "Custom Software", "Islamic Finance", "Real Estate"];
 
@@ -14,13 +15,6 @@ const products = [
 export default function Hero() {
   return (
     <section className="relative min-h-[92vh] flex items-center overflow-hidden" style={{ backgroundColor: "var(--bg-page)" }}>
-      {/* Decorative rings */}
-      <svg aria-hidden className="absolute -right-48 top-1/2 -translate-y-1/2 w-[820px] h-[820px] pointer-events-none hidden lg:block" viewBox="0 0 820 820" fill="none">
-        <circle cx="410" cy="410" r="409" stroke="rgba(31,61,43,0.05)" />
-        <circle cx="410" cy="410" r="310" stroke="rgba(31,61,43,0.05)" />
-        <circle cx="410" cy="410" r="210" stroke="rgba(139,92,246,0.35)" />
-        <circle cx="410" cy="410" r="110" stroke="rgba(31,61,43,0.05)" />
-      </svg>
 
       <div className="relative max-w-7xl mx-auto px-6 pt-28 pb-20 w-full">
         <div className="grid lg:grid-cols-[1.2fr_1fr] gap-16 items-center">
@@ -63,8 +57,13 @@ export default function Hero() {
             </ul>
           </div>
 
-          {/* Product panel */}
-          <div className="hero-in" style={{ animationDelay: "300ms" }}>
+          {/* 3D product showcase (wide screens, 1280px+) */}
+          <div className="hero-in hidden xl:block" style={{ animationDelay: "300ms" }}>
+            <HeroShowcase3D />
+          </div>
+
+          {/* Product panel (phones, tablets and small laptops) */}
+          <div className="hero-in xl:hidden" style={{ animationDelay: "300ms" }}>
             <div className="rounded-[28px] p-3" style={{ backgroundColor: "#E1D3B6", border: "1px solid var(--border)" }}>
               <p className="px-4 pt-3 pb-3 text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: "var(--text-faint)" }}>
                 Our Products
@@ -74,7 +73,7 @@ export default function Hero() {
                   <Link
                     key={p.name}
                     href={p.href}
-                    {...newTab}
+                    {...linkTargetProps(p.href)}
                     className="lift-card group relative overflow-hidden flex items-center justify-between rounded-2xl px-6 py-6"
                     style={p.featured ? { backgroundColor: "#1F3D2B" } : { backgroundColor: "#F6F0E4", border: "1px solid var(--border)" }}
                   >

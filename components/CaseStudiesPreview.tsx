@@ -30,7 +30,7 @@ const caseStudies = [
     status: "Strategic Development",
     statusColor: "text-[#C9A84C]",
     disclaimer: "In strategic development with Shariah advisory collaboration.",
-    href: "/amanah-ai",
+    href: "/aylinor",
   },
 ];
 

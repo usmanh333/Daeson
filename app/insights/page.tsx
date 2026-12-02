@@ -306,6 +306,50 @@ const articles = [
   {
     category: "Islamic Finance",
     color: "var(--gold)",
+    rawColor: "#8B5CF6",
+    title: "ChatGPT and Claude Are Not Your Shariah Officer: 6 Risks Islamic Banks Overlook",
+    excerpt:
+      "Your team is probably already using AI chatbots. Six risks Islamic banks overlook, from confident wrong answers to missing audit trails, and what a purpose-built approach changes.",
+    readTime: "7 min read",
+    topics: ["AI Risks", "Shariah Compliance", "Workshop"],
+    href: "/insights/chatgpt-claude-shariah-compliance-risks",
+  },
+  {
+    category: "Islamic Finance",
+    color: "var(--gold)",
+    rawColor: "#8B5CF6",
+    title: "AI in Islamic Banking: 7 Practical Uses, and the Risks Nobody Mentions",
+    excerpt:
+      "How AI is used in Islamic banking today, from customer service to compliance preparation, plus the risks to manage before deploying it.",
+    readTime: "6 min read",
+    topics: ["AI in Islamic Banking", "Islamic Fintech", "Governance"],
+    href: "/insights/ai-in-islamic-banking",
+  },
+  {
+    category: "Real Estate Operations",
+    color: "var(--blue)",
+    rawColor: "#8B5CF6",
+    title: "How Software Automates Property Transfer Workflows",
+    excerpt:
+      "Property transfers stall because of small handoffs nobody tracks. What software automates at each stage, and what people still own.",
+    readTime: "6 min read",
+    topics: ["Property Transfer", "Workflow Automation", "PropTech"],
+    href: "/insights/property-transfer-workflow-automation",
+  },
+  {
+    category: "Islamic Finance",
+    color: "var(--gold)",
+    rawColor: "#8B5CF6",
+    title: "Shariah Consulting vs Islamic Fintech Consulting: Which Does Your Product Need?",
+    excerpt:
+      "Shariah consultants decide what is permissible; Islamic fintech consultants turn approved structures into products. When you need each.",
+    readTime: "5 min read",
+    topics: ["Shariah Consulting", "Islamic Fintech", "Consultancy"],
+    href: "/insights/shariah-consulting-vs-islamic-fintech-consulting",
+  },
+  {
+    category: "Islamic Finance",
+    color: "var(--gold)",
     rawColor: "var(--gold)",
     title: "What Is the Difference Between a Bank's Shariah Department and a Shariah Advisory Firm?",
     excerpt:

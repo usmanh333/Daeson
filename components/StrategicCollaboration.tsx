@@ -63,7 +63,7 @@ export default function StrategicCollaboration() {
                 qualified scholars.
               </p>
               <Link
-                href="/amanah-ai"
+                href="/aylinor"
                 className="inline-flex items-center gap-2 text-[13px] font-semibold transition-colors"
                 style={{ color: "var(--gold)" }}
                 onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = "var(--gold-light)")}

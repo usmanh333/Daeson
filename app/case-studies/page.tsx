@@ -53,7 +53,7 @@ const cases = [
     ],
     modules: ["Shariah Compliance", "Governance", "Audit-Ready Records"],
     disclaimer: "In strategic development with Shariah advisory collaboration. Advisory note: Aylinor is decision-support infrastructure, it does not issue Shariah rulings.",
-    href: "/amanah-ai",
+    href: "/aylinor",
   },
   {
     tag: "Law Enforcement Systems",

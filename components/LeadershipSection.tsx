@@ -2,11 +2,13 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import { Linkedin, Mail, ArrowUpRight } from "lucide-react";
 
 const leaders = [
   {
     initials: "MZ",
+    photo: "/team/mahnoor-zafar.jpg",
     name: "Mahnoor Zafar",
     title: "Founder & Strategic Systems Lead",
     accentColor: "var(--blue)",
@@ -24,6 +26,7 @@ const leaders = [
   },
   {
     initials: "UA",
+    photo: "/team/usman-ahmad.jpg",
     name: "Usman Ahmad",
     title: "Co-Founder & Technical Lead",
     accentColor: "var(--text-secondary)",
@@ -132,20 +135,18 @@ export default function LeadershipSection() {
               />
 
               {/* Avatar + Name row */}
-              <div className="flex items-start gap-5 mb-6">
+              <div className="flex items-center gap-5 mb-6">
                 <div
-                  className="relative w-14 h-14 rounded-xl border flex items-center justify-center shrink-0"
-                  style={{
-                    background: `linear-gradient(135deg, ${leader.rawAccent}16 0%, ${leader.rawAccent}06 100%)`,
-                    borderColor: `${leader.rawAccent}28`,
-                  }}
+                  className="relative w-24 h-24 rounded-2xl overflow-hidden shrink-0"
+                  style={{ border: "1px solid var(--border-strong)", backgroundColor: "#F6F0E4" }}
                 >
-                  <span
-                    className="text-[17px] font-black tracking-tight"
-                    style={{ color: leader.accentColor }}
-                  >
-                    {leader.initials}
-                  </span>
+                  <Image
+                    src={leader.photo}
+                    alt={`${leader.name}, ${leader.title} at Daeson Technologies`}
+                    fill
+                    sizes="96px"
+                    className="object-cover object-top"
+                  />
                 </div>
 
                 <div>

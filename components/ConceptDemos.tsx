@@ -47,7 +47,7 @@ const demos = [
       "Scholar Review Interface",
     ],
     note: "Aylinor is currently being developed in strategic collaboration with Shariah advisory expertise to support practical workflow alignment.",
-    primaryCta: { label: "Learn More", href: "/amanah-ai" },
+    primaryCta: { label: "Learn More", href: "/aylinor" },
     secondaryCta: { label: "Express Interest", href: "/contact" },
     accentColor: "var(--gold)",
     disclaimer: true,

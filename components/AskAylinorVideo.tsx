@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ShieldCheck, Lock, UserCheck, ArrowRight } from "lucide-react";
-import { PRODUCT_URLS, newTab } from "@/lib/products";
+import { PRODUCT_URLS } from "@/lib/products";
 
 const points = [
   {
@@ -63,7 +63,7 @@ export default function AskAylinorVideo() {
             <Link href="/contact" className="btn-solid inline-flex items-center gap-2 px-7 py-4 text-[14px] font-bold rounded-xl">
               Contact Us for Full Software Access <ArrowRight size={15} />
             </Link>
-            <Link href={PRODUCT_URLS.aylinor} {...newTab} className="btn-ghost inline-flex items-center gap-2 px-6 py-4 text-[14px] font-semibold rounded-xl">
+            <Link href={PRODUCT_URLS.aylinor} className="btn-ghost inline-flex items-center gap-2 px-6 py-4 text-[14px] font-semibold rounded-xl">
               Explore Aylinor
             </Link>
           </div>

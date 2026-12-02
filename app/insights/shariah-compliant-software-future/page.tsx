@@ -299,7 +299,7 @@ export default function ArticlePage() {
                   Let&apos;s Build Together <ArrowRight size={14} />
                 </Link>
                 <Link
-                  href="/amanah-ai"
+                  href="/aylinor"
                   className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all"
                   style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}
                 >
@@ -334,7 +334,7 @@ export default function ArticlePage() {
               </p>
             </Link>
             <Link
-              href="/amanah-ai"
+              href="/aylinor"
               className="p-5 rounded-xl block transition-all"
               style={{ backgroundColor: "var(--bg-surface)", border: "1px solid var(--border)" }}
             >

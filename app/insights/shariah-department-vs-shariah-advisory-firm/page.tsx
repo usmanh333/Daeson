@@ -272,7 +272,7 @@ export default function ArticlePage() {
             <p className={P}>
               Both internal teams and advisory firms spend a large share of their time on the work around a decision:
               collecting documents, tracking versions, chasing approvals and keeping records.{" "}
-              <Link href="/amanah-ai" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Aylinor</Link>,
+              <Link href="/aylinor" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Aylinor</Link>,
               Daeson Technologies&apos; Shariah compliance and governance platform, is built to make that review process
               structured and traceable for both, while the Shariah board keeps final authority.
             </p>

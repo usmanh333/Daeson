@@ -70,7 +70,7 @@ const caseStudies = [
       { metric: "70% less", label: "Scholar time on documentation" },
       { metric: "100%", label: "Compliance audit trail" },
     ],
-    href: "/amanah-ai",
+    href: "/aylinor",
     linkLabel: "Explore Aylinor",
   },
 ];

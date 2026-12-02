@@ -131,7 +131,7 @@ export default function ArticlePage() {
               engine will actually save you work across three jurisdictions, or whether you&apos;ll own
               your compliance history if you ever switch providers. Those are the questions that decide
               whether the software is still the right decision three years in, which is what
-              we built <Link href="/amanah-ai" style={{ color: "var(--gold)", fontWeight: 600 }}>Aylinor</Link> to
+              we built <Link href="/aylinor" style={{ color: "var(--gold)", fontWeight: 600 }}>Aylinor</Link> to
               answer honestly, not just demo well.
             </p>
           </div>
@@ -156,7 +156,7 @@ export default function ArticlePage() {
                 <Link href="/contact" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-bold rounded-xl hover:opacity-90 transition-all" style={{ backgroundColor: "var(--purple-fill)", color: "#FFFFFF" }}>
                   Talk to Us <ArrowRight size={14} />
                 </Link>
-                <Link href="/amanah-ai" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all" style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}>
+                <Link href="/aylinor" className="inline-flex items-center gap-2 px-7 py-3.5 text-[14px] font-semibold rounded-xl transition-all" style={{ border: "1px solid var(--gold-border)", color: "var(--gold)" }}>
                   Explore Aylinor
                 </Link>
               </div>
