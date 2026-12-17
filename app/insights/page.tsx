@@ -307,6 +307,61 @@ const articles = [
     category: "Islamic Finance",
     color: "var(--gold)",
     rawColor: "#8B5CF6",
+    title: "What Is Murabaha? How Islamic Cost-Plus Financing Works",
+    excerpt:
+      "The most used Islamic financing contract, explained step by step: how it works, a worked example, the conditions that make it valid, and where it goes wrong.",
+    readTime: "9 min read",
+    topics: ["Murabaha", "Cost-Plus Sale", "Islamic Banking"],
+    href: "/insights/what-is-murabaha",
+  },
+  {
+    category: "Islamic Finance",
+    color: "var(--gold)",
+    rawColor: "#8B5CF6",
+    title: "What Is Ijarah? Islamic Leasing and How It Works",
+    excerpt:
+      "Ijarah explained: the bank owns the asset, the customer pays rent, and ownership can transfer at the end. Includes lease-to-own and a comparison with conventional leases.",
+    readTime: "8 min read",
+    topics: ["Ijarah", "Islamic Leasing", "Lease-to-Own"],
+    href: "/insights/what-is-ijarah",
+  },
+  {
+    category: "Islamic Finance",
+    color: "var(--gold)",
+    rawColor: "#8B5CF6",
+    title: "What Is Musharakah? Partnership Financing and Diminishing Musharakah",
+    excerpt:
+      "How Islamic partnership financing works, how profit and loss are shared, and how Diminishing Musharakah powers Islamic home finance, with an ownership chart.",
+    readTime: "9 min read",
+    topics: ["Musharakah", "Home Finance", "Profit Sharing"],
+    href: "/insights/what-is-musharakah",
+  },
+  {
+    category: "Islamic Finance",
+    color: "var(--gold)",
+    rawColor: "#8B5CF6",
+    title: "Murabaha vs Mudarabah (Modaraba): What Is the Difference?",
+    excerpt:
+      "A sale with fixed profit versus a partnership with shared risk. Compare returns, loss, use cases and the meaning of Modaraba in Pakistan.",
+    readTime: "8 min read",
+    topics: ["Murabaha", "Mudarabah", "Modaraba"],
+    href: "/insights/murabaha-vs-mudarabah-modaraba",
+  },
+  {
+    category: "Islamic Fintech",
+    color: "var(--gold)",
+    rawColor: "#8B5CF6",
+    title: "Not Everyone Can Build an Islamic Fintech. Here Is What It Takes.",
+    excerpt:
+      "Seven layers most founders miss, from Shariah governance and contract engineering to licensing and audit evidence, plus a readiness checklist.",
+    readTime: "10 min read",
+    topics: ["Islamic Fintech", "Shariah Governance", "Startups"],
+    href: "/insights/who-can-build-an-islamic-fintech",
+  },
+  {
+    category: "Islamic Finance",
+    color: "var(--gold)",
+    rawColor: "#8B5CF6",
     title: "ChatGPT and Claude Are Not Your Shariah Officer: 6 Risks Islamic Banks Overlook",
     excerpt:
       "Your team is probably already using AI chatbots. Six risks Islamic banks overlook, from confident wrong answers to missing audit trails, and what a purpose-built approach changes.",
@@ -889,6 +944,10 @@ const articles = [
 ];
 
 const geoTopics = [
+  { label: "What Is Murabaha", color: "#F3ECDD" },
+  { label: "Ijarah and Musharakah Explained", color: "#F3ECDD" },
+  { label: "Murabaha vs Modaraba", color: "#F3ECDD" },
+  { label: "Building an Islamic Fintech", color: "#F3ECDD" },
   { label: "Real Estate SaaS Fatigue", color: "#F3ECDD" },
   { label: "Murabaha Workflow Digitization", color: "#F3ECDD" },
   { label: "AI Lead Qualification", color: "#F3ECDD" },

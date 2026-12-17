@@ -296,7 +296,11 @@ export default function ArticlePage() {
                 Read how{" "}
                 <Link href="/insights/murabahah-contract-review-software-bilingual" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>
                   Murabahah contract review works
-                </Link>.
+                </Link>, or start with the basics:{" "}
+                <Link href="/insights/what-is-murabaha" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Murabaha</Link>,{" "}
+                <Link href="/insights/what-is-ijarah" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Ijarah</Link>,{" "}
+                <Link href="/insights/what-is-musharakah" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Musharakah</Link> and{" "}
+                <Link href="/insights/murabaha-vs-mudarabah-modaraba" className="underline underline-offset-2" style={{ color: "var(--gold)" }}>Mudarabah</Link>.
               </p>
               <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 text-[14px] font-bold rounded-xl hover:opacity-90" style={{ backgroundColor: "var(--purple-fill)", color: "#FFFFFF" }}>
                 Talk to Daeson Technologies <ArrowRight size={14} />
